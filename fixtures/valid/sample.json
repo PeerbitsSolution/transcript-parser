@@ -1,0 +1,37 @@
+[
+  {
+    "id": "utt-1",
+    "speaker": "Speaker 1",
+    "text": "Good morning. How are you feeling today?",
+    "startTime": 1000,
+    "endTime": 3200
+  },
+  {
+    "id": "utt-2",
+    "speaker": "Speaker 1",
+    "text": "I see you are here for a routine checkup.",
+    "startTime": 3400,
+    "endTime": 5100
+  },
+  {
+    "id": "utt-3",
+    "speaker": "Speaker 2",
+    "text": "Good morning. I've been feeling mostly fine,",
+    "startTime": 6000,
+    "endTime": 8500
+  },
+  {
+    "id": "utt-4",
+    "speaker": "Speaker 2",
+    "text": "just a mild occasional cough over the past three days.",
+    "startTime": 8700,
+    "endTime": 11200
+  },
+  {
+    "id": "utt-5",
+    "speaker": "Speaker 1",
+    "text": "Let's take a look at your vital signs and check your lungs.",
+    "startTime": 12500,
+    "endTime": 15000
+  }
+]

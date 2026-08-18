@@ -1,0 +1,7 @@
+# Global code owners
+*                       @PeerbitsSolution/healthtech-oss
+
+# Security and IP-sensitive surfaces: strict deterministic role mapper & fixtures
+/src/apply-role-hints.ts @PeerbitsSolution/healthtech-oss
+/fixtures/              @PeerbitsSolution/healthtech-oss
+SECURITY.md             @PeerbitsSolution/healthtech-oss
