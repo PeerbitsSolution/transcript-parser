@@ -39,7 +39,10 @@ npm install @peerbits/transcript-parser
 
 ---
 
-## 4. Quick Start
+## 4. Demo and Quick Start
+
+[Peerbits HealthTech - Transcript Parser Demo](https://healthcare.peerbits.com/demo/transcript-parser)
+
 
 ```ts
 import { parseTranscript } from "@peerbits/transcript-parser";
